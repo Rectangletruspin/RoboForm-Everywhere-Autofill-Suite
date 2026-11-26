@@ -1,0 +1,23 @@
+{
+  "repo": "roboform-everywhere-autofill-suite",
+  "product": "RoboForm Everywhere Autofill Suite",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "roboform-everywhere-autofill",
+    "roboform-everywhere",
+    "how-to-install-roboform-everywhere",
+    "how-to-setup-roboform-everywhere",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "roboform-autofill",
+    "roboform-everywhere-autofill-suite"
+  ],
+  "site": "unaflore.co",
+  "product_title": "RoboForm Everywhere Autofill Suite"
+}
